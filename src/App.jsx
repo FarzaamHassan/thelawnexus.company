@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Nav from './components/Nav';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -31,6 +32,7 @@ function App() {
       <Footer onContactClick={openContact} />
       <ContactFloating />
       <ContactModal isOpen={isContactOpen} onClose={closeContact} />
+      <Analytics />
     </div>
   );
 }

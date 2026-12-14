@@ -224,7 +224,7 @@ export default function Footer({ onContactClick }) {
                 {/* Footer Bottom Row */}
                 <div className="footer-bottom">
                     <div className="footer-copy-text">
-                        © 2026 The Law Nexus • Ahmad Hassan Adv. All Rights Reserved. (thelawnexus95.com)
+                        © 2026 The Law Nexus • Ahmad Hassan Adv. All Rights Reserved. (thelawnexus.company)
                     </div>
 
                     <div className="social-links">
